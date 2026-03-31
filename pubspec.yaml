@@ -1,0 +1,58 @@
+name: turbasen
+description: "A Flutter hiking app for checking in at Norwegian destinations."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^3.12.1
+  firebase_auth: ^5.5.1
+  cloud_firestore: ^5.6.5
+  firebase_storage: ^12.4.4
+
+  # Auth providers
+  google_sign_in: ^6.2.2
+  sign_in_with_apple: ^6.1.4
+
+  # Maps
+  mapbox_maps_flutter: ^2.6.0
+
+  # State management
+  flutter_riverpod: ^2.6.1
+
+  # Location
+  geolocator: ^13.0.2
+  permission_handler: ^11.3.1
+
+  # Image
+  image_picker: ^1.1.2
+  cached_network_image: ^3.4.1
+  gal: ^2.3.0
+
+  # Routing
+  go_router: ^14.8.1
+
+  # HTTP
+  http: ^1.2.0
+
+  # Utils
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  path_provider: ^2.1.0
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
